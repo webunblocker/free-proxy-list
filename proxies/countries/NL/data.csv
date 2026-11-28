@@ -1,0 +1,10 @@
+ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
+"144.124.251.24","10810","NL","Netherlands","HTTP","Unknown","false","Transparent","18","765","2026-11-28T19:59:48Z","18.795787545787547"
+"144.124.251.24","10601","NL","Netherlands","HTTP","Unknown","false","Elite","17","790","2026-11-28T19:59:43Z","17.43830787309048"
+"144.124.251.24","10689","NL","Netherlands","HTTP|HTTPS","Unknown","false","Elite","15","809","2026-11-28T19:59:49Z","15.625759416767924"
+"144.124.251.24","10563","NL","Netherlands","HTTP","Unknown","false","Transparent","14","783","2026-11-28T19:59:49Z","14.880650076180801"
+"144.124.251.24","11274","NL","Netherlands","HTTPS","Unknown","false","Elite","12","852","2026-11-28T19:59:44Z","12.938596491228072"
+"144.124.251.24","11011","NL","Netherlands","HTTP|HTTPS","Unknown","false","Elite","11","952","2026-11-28T19:59:49Z","11.85344827586207"
+"144.124.251.24","10064","NL","Netherlands","HTTP|HTTPS","Unknown","false","Elite","10","971","2026-11-28T19:59:46Z","10.909090909090908"
+"144.124.251.24","10551","NL","Netherlands","HTTP","Unknown","false","Transparent","10","757","2026-11-28T19:59:49Z","10.79271558650241"
+"144.124.251.24","11403","NL","Netherlands","HTTP|HTTPS","Unknown","false","Elite","8","755","2026-11-28T19:59:49Z","8.775510204081632"

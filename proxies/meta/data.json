@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T07:47:56.050Z",
+  "timestamp": "2026-11-28T20:01:20.572Z",
   "scope": "verified-working",
   "max_check_age_hours": 2,
   "status": "available",
@@ -9,24 +9,25 @@
     "working_only": true
   },
   "collection": {
-    "received": 209,
+    "received": 362,
     "excluded_unchecked_failed_or_stale": 0,
     "complete": true
   },
   "checks": {
-    "oldest": "2026-11-28T07:46:13Z",
-    "newest": "2026-11-28T07:47:20Z"
+    "oldest": "2026-11-28T19:59:34Z",
+    "newest": "2026-11-28T20:00:35Z"
   },
   "totals": {
-    "all": 209,
+    "all": 362,
     "protocols": {
-      "http": 155,
-      "https": 4,
-      "socks4": 2,
-      "socks5": 54
+      "http": 300,
+      "https": 14,
+      "socks4": 1,
+      "socks5": 60
     },
     "countries": {
-      "ZZ": 209
+      "NL": 9,
+      "ZZ": 353
     }
   },
   "downloads": {
@@ -62,6 +63,11 @@
         "json": "https://cdn.jsdelivr.net/gh/webunblocker/free-proxy-list@main/proxies/countries/ZZ/data.json",
         "txt": "https://cdn.jsdelivr.net/gh/webunblocker/free-proxy-list@main/proxies/countries/ZZ/data.txt",
         "csv": "https://cdn.jsdelivr.net/gh/webunblocker/free-proxy-list@main/proxies/countries/ZZ/data.csv"
+      },
+      "NL": {
+        "json": "https://cdn.jsdelivr.net/gh/webunblocker/free-proxy-list@main/proxies/countries/NL/data.json",
+        "txt": "https://cdn.jsdelivr.net/gh/webunblocker/free-proxy-list@main/proxies/countries/NL/data.txt",
+        "csv": "https://cdn.jsdelivr.net/gh/webunblocker/free-proxy-list@main/proxies/countries/NL/data.csv"
       }
     }
   },
