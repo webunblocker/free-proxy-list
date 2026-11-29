@@ -1,4 +1,8 @@
 ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
-"103.237.102.191","11111","ZZ","Unknown","HTTP|HTTPS","Unknown","false","Elite","95","1225","2026-11-29T07:24:16Z","81.42322405495456"
-"165.154.7.156","8888","ZZ","Unknown","HTTP|HTTPS","Unknown","false","Elite","61","1734","2026-11-29T07:24:17Z","52.31685348278623"
-"5.198.179.172","10800","ZZ","Unknown","HTTP|HTTPS","Unknown","false","Elite","35","4969","2026-11-29T07:24:52Z","24.864521591871295"
+"103.165.41.114","3128","ID","Indonesia","HTTPS","Unknown","false","Elite","72","2874","2026-11-29T20:28:14Z","61.73684210526316"
+"219.148.171.178","9445","ZZ","Unknown","HTTPS","Unknown","false","Elite","58","1863","2026-11-29T20:28:46Z","49.480414648653245"
+"123.115.226.82","8888","ZZ","Unknown","HTTPS","Unknown","false","Elite","59","9197","2026-11-29T20:28:32Z","41.6877885843403"
+"124.128.149.84","8090","ZZ","Unknown","HTTP|HTTPS","Unknown","false","Elite","51","8401","2026-11-29T20:28:22Z","36.108979278587874"
+"52.214.92.206","6666","ZZ","Unknown","HTTP|HTTPS","Unknown","false","Transparent","21","1289","2026-11-29T20:28:24Z","18.045081967213115"
+"18.230.23.72","40524","ZZ","Unknown","HTTP|HTTPS","Unknown","false","Transparent","20","3785","2026-11-29T20:28:33Z","14.642375168690958"
+"103.90.27.150","8080","ZZ","Unknown","HTTP|HTTPS","Unknown","false","Transparent","15","4285","2026-11-29T20:28:28Z","10.917098445595853"
