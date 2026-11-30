@@ -1,2 +1,0 @@
-ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
-"103.165.41.114","3128","ID","Indonesia","HTTPS","Unknown","false","Elite","72","2874","2026-11-29T20:28:14Z","61.73684210526316"
