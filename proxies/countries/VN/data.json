@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "103.81.86.170",
+      "ip": "103.81.86.170",
+      "port": 8888,
+      "delay": 1694,
+      "country_code": "VN",
+      "country_name": "Vietnam",
+      "city": "Hanoi",
+      "checks_up": 103,
+      "checks_down": 3,
+      "anon": 4,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 97,
+      "last_seen": "2026-12-04T18:59:37Z",
+      "last_checked": "2026-12-04T20:47:48Z",
+      "health_score": 82.59433962264151
+    }
+  ]
+}

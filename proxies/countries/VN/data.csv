@@ -1,0 +1,2 @@
+ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
+"103.81.86.170","8888","VN","Vietnam","HTTP","Unknown","false","Elite","97","1694","2026-12-04T20:47:48Z","82.59433962264151"

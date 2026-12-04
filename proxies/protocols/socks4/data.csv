@@ -1,3 +1,1 @@
 ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
-"45.61.188.134","44499","ZZ","Unknown","SOCKS4|SOCKS5","Unknown","false","Elite","85","1642","2026-12-04T07:53:27Z","72.37142857142857"
-"165.154.20.187","10808","ZZ","Unknown","SOCKS4|SOCKS5","Unknown","false","Elite","34","5526","2026-12-04T07:53:33Z","24.12230215827338"
