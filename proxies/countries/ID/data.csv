@@ -1,0 +1,2 @@
+ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
+"154.18.255.146","1111","ID","Indonesia","HTTP","Unknown","false","Anonymous","99","1048","2026-12-06T07:29:18Z","84.64360587002096"
