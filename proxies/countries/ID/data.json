@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "103.178.42.7",
+      "ip": "103.178.42.7",
+      "port": 8080,
+      "delay": 4473,
+      "country_code": "ID",
+      "country_name": "Indonesia",
+      "city": "Jakarta Pusat",
+      "checks_up": 1501,
+      "checks_down": 3339,
+      "anon": 3,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Anonymous",
+      "uptime": 31,
+      "last_seen": "2026-12-08T15:15:35Z",
+      "last_checked": "2026-12-08T18:23:02Z",
+      "health_score": 21.708677685950413
+    }
+  ]
+}

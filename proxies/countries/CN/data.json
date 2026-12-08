@@ -1,0 +1,29 @@
+{
+  "data": [
+    {
+      "host": "111.196.30.74",
+      "ip": "111.196.30.74",
+      "port": 8888,
+      "delay": 1803,
+      "country_code": "CN",
+      "country_name": "China",
+      "checks_up": 10712,
+      "checks_down": 4555,
+      "anon": 0,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 70,
+      "last_seen": "2026-12-08T13:05:15Z",
+      "last_checked": "2026-12-08T18:22:55Z",
+      "health_score": 59.63974585707736
+    }
+  ]
+}
