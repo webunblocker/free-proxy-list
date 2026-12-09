@@ -1,2 +1,0 @@
-ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
-"103.178.42.7","8080","ID","Indonesia","HTTP","Unknown","false","Anonymous","31","4473","2026-12-08T18:23:02Z","21.708677685950413"
