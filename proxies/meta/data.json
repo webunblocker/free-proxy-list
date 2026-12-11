@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T22:41:41.837Z",
+  "timestamp": "2026-12-11T15:04:21.963Z",
   "scope": "verified-working",
   "max_check_age_hours": 2,
   "status": "available",
@@ -9,24 +9,24 @@
     "working_only": true
   },
   "collection": {
-    "received": 129,
+    "received": 77,
     "excluded_unchecked_failed_or_stale": 0,
     "complete": true
   },
   "checks": {
-    "oldest": "2026-12-10T22:40:33Z",
-    "newest": "2026-12-10T22:41:35Z"
+    "oldest": "2026-12-11T15:03:08Z",
+    "newest": "2026-12-11T15:03:56Z"
   },
   "totals": {
-    "all": 129,
+    "all": 77,
     "protocols": {
-      "http": 108,
-      "https": 12,
+      "http": 57,
+      "https": 13,
       "socks4": 0,
-      "socks5": 20
+      "socks5": 19
     },
     "countries": {
-      "ZZ": 129
+      "ZZ": 77
     }
   },
   "downloads": {
