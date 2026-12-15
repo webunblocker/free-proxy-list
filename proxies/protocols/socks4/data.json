@@ -4,11 +4,11 @@
       "host": "45.61.188.134",
       "ip": "45.61.188.134",
       "port": 44499,
-      "delay": 552,
+      "delay": 2270,
       "country_code": "ZZ",
       "country_name": "Unknown",
-      "checks_up": 28942,
-      "checks_down": 5061,
+      "checks_up": 29471,
+      "checks_down": 5152,
       "anon": 4,
       "http": 0,
       "ssl": 0,
@@ -22,9 +22,35 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 85,
-      "last_seen": "2026-12-14T13:59:18Z",
-      "last_checked": "2026-12-14T14:00:37Z",
-      "health_score": 85.1160191747787
+      "last_seen": "2026-12-15T13:54:18Z",
+      "last_checked": "2026-12-15T13:53:40Z",
+      "health_score": 72.35176039049186
+    },
+    {
+      "host": "104.248.151.220",
+      "ip": "104.248.151.220",
+      "port": 57554,
+      "delay": 3277,
+      "country_code": "ZZ",
+      "country_name": "Unknown",
+      "checks_up": 1171,
+      "checks_down": 5268,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 1,
+      "protocols": [
+        "SOCKS4",
+        "SOCKS5"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 18,
+      "last_seen": "2026-12-15T13:54:18Z",
+      "last_checked": "2026-12-15T13:54:23Z",
+      "health_score": 12.730237614536419
     }
   ]
 }

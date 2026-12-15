@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14T14:02:24.063Z",
+  "timestamp": "2026-12-15T13:55:36.034Z",
   "scope": "verified-working",
   "max_check_age_hours": 2,
   "status": "available",
@@ -14,16 +14,16 @@
     "complete": true
   },
   "checks": {
-    "oldest": "2026-12-14T14:00:37Z",
-    "newest": "2026-12-14T14:01:18Z"
+    "oldest": "2026-12-15T13:53:37Z",
+    "newest": "2026-12-15T13:54:38Z"
   },
   "totals": {
     "all": 119,
     "protocols": {
-      "http": 83,
-      "https": 12,
-      "socks4": 1,
-      "socks5": 36
+      "http": 93,
+      "https": 20,
+      "socks4": 2,
+      "socks5": 26
     },
     "countries": {
       "ZZ": 119
