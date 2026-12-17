@@ -1,2 +1,2 @@
 ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
-"165.101.125.50","3125","ID","Indonesia","HTTP","Unknown","false","Anonymous","59","895","2026-12-17T05:49:50Z","59.25925925925925"
+"103.49.228.74","3125","ID","Indonesia","HTTP","Unknown","false","Anonymous","78","2453","2026-12-17T13:01:20Z","66.40625"
