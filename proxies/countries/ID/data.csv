@@ -1,2 +1,2 @@
 ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
-"172.232.85.95","8118","IN","India","HTTPS","Unknown","false","Elite","55","1944","2026-12-16T21:01:47Z","47.42753623188406"
+"165.101.125.50","3125","ID","Indonesia","HTTP","Unknown","false","Anonymous","59","895","2026-12-17T05:49:50Z","59.25925925925925"
