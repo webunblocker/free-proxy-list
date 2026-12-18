@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "177.93.57.82",
+      "ip": "177.93.57.82",
+      "port": 12345,
+      "delay": 7643,
+      "country_code": "CO",
+      "country_name": "Colombia",
+      "city": "Quibd?",
+      "checks_up": 238,
+      "checks_down": 2837,
+      "anon": 0,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 7,
+      "last_seen": "2026-12-18T18:35:39Z",
+      "last_checked": "2026-12-18T21:57:10Z",
+      "health_score": 5.417886178861788
+    }
+  ]
+}
