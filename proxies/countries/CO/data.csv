@@ -1,2 +1,0 @@
-ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
-"177.93.57.82","12345","CO","Colombia","HTTP","Unknown","false","Transparent","7","7643","2026-12-18T21:57:10Z","5.417886178861788"
