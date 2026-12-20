@@ -1,0 +1,2 @@
+ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
+"103.103.42.89","8080","PK","Pakistan","HTTP","Unknown","false","Anonymous","86","2179","2026-12-20T17:22:54Z","73.69327073552425"

@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "103.103.42.89",
+      "ip": "103.103.42.89",
+      "port": 8080,
+      "delay": 2179,
+      "country_code": "PK",
+      "country_name": "Pakistan",
+      "city": "Gujranwala",
+      "checks_up": 554,
+      "checks_down": 85,
+      "anon": 3,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Anonymous",
+      "uptime": 86,
+      "last_seen": "2026-12-20T03:05:15Z",
+      "last_checked": "2026-12-20T17:22:54Z",
+      "health_score": 73.69327073552425
+    }
+  ]
+}
