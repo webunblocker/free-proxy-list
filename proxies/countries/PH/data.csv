@@ -1,2 +1,0 @@
-ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
-"180.191.137.49","8080","PH","Philippines","HTTP","Unknown","false","Transparent","26","3969","2026-12-20T21:34:33Z","18.662175168431183"
