@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "128.199.37.92",
+      "ip": "128.199.37.92",
+      "port": 1080,
+      "delay": 3148,
+      "country_code": "NL",
+      "country_name": "Netherlands",
+      "city": "Amsterdam",
+      "checks_up": 3724,
+      "checks_down": 6717,
+      "anon": 0,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 1,
+      "protocols": [
+        "SOCKS5"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 35,
+      "last_seen": "2026-12-24T09:59:37Z",
+      "last_checked": "2026-12-24T13:51:05Z",
+      "health_score": 24.96695718800881
+    }
+  ]
+}
