@@ -1,14 +1,14 @@
 {
   "data": [
     {
-      "host": "45.61.188.134",
-      "ip": "45.61.188.134",
-      "port": 44499,
-      "delay": 540,
+      "host": "104.248.151.220",
+      "ip": "104.248.151.220",
+      "port": 57554,
+      "delay": 5146,
       "country_code": "ZZ",
       "country_name": "Unknown",
-      "checks_up": 33784,
-      "checks_down": 5899,
+      "checks_up": 1434,
+      "checks_down": 6077,
       "anon": 4,
       "http": 0,
       "ssl": 0,
@@ -21,10 +21,10 @@
       "anonymity_level": "Unknown",
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
-      "uptime": 85,
-      "last_seen": "2026-12-24T22:49:18Z",
-      "last_checked": "2026-12-24T22:51:32Z",
-      "health_score": 85.13469243756772
+      "uptime": 19,
+      "last_seen": "2026-12-25T05:14:18Z",
+      "last_checked": "2026-12-25T05:57:30Z",
+      "health_score": 13.364398881640259
     }
   ]
 }
