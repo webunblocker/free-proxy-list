@@ -1,3 +1,30 @@
 {
-  "data": []
+  "data": [
+    {
+      "host": "45.61.188.134",
+      "ip": "45.61.188.134",
+      "port": 44499,
+      "delay": 540,
+      "country_code": "ZZ",
+      "country_name": "Unknown",
+      "checks_up": 34170,
+      "checks_down": 5965,
+      "anon": 4,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 1,
+      "socks5": 1,
+      "protocols": [
+        "SOCKS4",
+        "SOCKS5"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Elite",
+      "uptime": 85,
+      "last_seen": "2026-12-25T22:54:18Z",
+      "last_checked": "2026-12-25T22:52:36Z",
+      "health_score": 85.13766039616296
+    }
+  ]
 }
