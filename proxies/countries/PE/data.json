@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "190.116.183.178",
+      "ip": "190.116.183.178",
+      "port": 999,
+      "delay": 5760,
+      "country_code": "PE",
+      "country_name": "Peru",
+      "city": "Chiclayo",
+      "checks_up": 849,
+      "checks_down": 2784,
+      "anon": 0,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 23,
+      "last_seen": "2026-12-26T01:09:15Z",
+      "last_checked": "2026-12-26T12:58:32Z",
+      "health_score": 16.358381502890172
+    }
+  ]
+}
