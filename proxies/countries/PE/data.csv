@@ -1,2 +1,0 @@
-ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
-"190.116.183.178","999","PE","Peru","HTTP","Unknown","false","Transparent","23","5760","2026-12-26T12:58:32Z","16.358381502890172"
