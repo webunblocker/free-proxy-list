@@ -1,2 +1,0 @@
-ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
-"47.247.131.18","1080","IN","India","SOCKS5","Unknown","false","Transparent","24","6259","2026-12-25T22:52:54Z","17.428131416837783"
