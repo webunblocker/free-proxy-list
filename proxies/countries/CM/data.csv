@@ -1,0 +1,2 @@
+ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
+"102.244.78.61","8081","CM","Cameroon","HTTP","Unknown","false","Transparent","83","1891","2026-12-27T13:14:47Z","71.3135593220339"

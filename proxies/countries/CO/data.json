@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "200.10.31.158",
+      "ip": "200.10.31.158",
+      "port": 999,
+      "delay": 6162,
+      "country_code": "CO",
+      "country_name": "Colombia",
+      "city": "Pereira",
+      "checks_up": 652,
+      "checks_down": 5723,
+      "anon": 0,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 10,
+      "last_seen": "2026-12-27T08:53:19Z",
+      "last_checked": "2026-12-27T13:14:13Z",
+      "health_score": 7.159215686274509
+    }
+  ]
+}

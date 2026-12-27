@@ -1,0 +1,2 @@
+ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
+"200.10.31.158","999","CO","Colombia","HTTP","Unknown","false","Transparent","10","6162","2026-12-27T13:14:13Z","7.159215686274509"
