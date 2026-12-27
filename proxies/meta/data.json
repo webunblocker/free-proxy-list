@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T13:15:05.051Z",
+  "timestamp": "2026-12-27T22:15:26.403Z",
   "scope": "verified-working",
   "max_check_age_hours": 2,
   "status": "available",
@@ -9,26 +9,25 @@
     "working_only": true
   },
   "collection": {
-    "received": 206,
+    "received": 213,
     "excluded_unchecked_failed_or_stale": 0,
     "complete": true
   },
   "checks": {
-    "oldest": "2026-12-27T13:13:52Z",
-    "newest": "2026-12-27T13:15:00Z"
+    "oldest": "2026-12-27T22:13:43Z",
+    "newest": "2026-12-27T22:14:50Z"
   },
   "totals": {
-    "all": 206,
+    "all": 213,
     "protocols": {
-      "http": 166,
-      "https": 14,
-      "socks4": 1,
-      "socks5": 40
+      "http": 169,
+      "https": 4,
+      "socks4": 0,
+      "socks5": 44
     },
     "countries": {
-      "CM": 1,
-      "CO": 1,
-      "ZZ": 204
+      "CN": 1,
+      "ZZ": 212
     }
   },
   "downloads": {
@@ -65,15 +64,10 @@
         "txt": "https://cdn.jsdelivr.net/gh/webunblocker/free-proxy-list@main/proxies/countries/ZZ/data.txt",
         "csv": "https://cdn.jsdelivr.net/gh/webunblocker/free-proxy-list@main/proxies/countries/ZZ/data.csv"
       },
-      "CM": {
-        "json": "https://cdn.jsdelivr.net/gh/webunblocker/free-proxy-list@main/proxies/countries/CM/data.json",
-        "txt": "https://cdn.jsdelivr.net/gh/webunblocker/free-proxy-list@main/proxies/countries/CM/data.txt",
-        "csv": "https://cdn.jsdelivr.net/gh/webunblocker/free-proxy-list@main/proxies/countries/CM/data.csv"
-      },
-      "CO": {
-        "json": "https://cdn.jsdelivr.net/gh/webunblocker/free-proxy-list@main/proxies/countries/CO/data.json",
-        "txt": "https://cdn.jsdelivr.net/gh/webunblocker/free-proxy-list@main/proxies/countries/CO/data.txt",
-        "csv": "https://cdn.jsdelivr.net/gh/webunblocker/free-proxy-list@main/proxies/countries/CO/data.csv"
+      "CN": {
+        "json": "https://cdn.jsdelivr.net/gh/webunblocker/free-proxy-list@main/proxies/countries/CN/data.json",
+        "txt": "https://cdn.jsdelivr.net/gh/webunblocker/free-proxy-list@main/proxies/countries/CN/data.txt",
+        "csv": "https://cdn.jsdelivr.net/gh/webunblocker/free-proxy-list@main/proxies/countries/CN/data.csv"
       }
     }
   },

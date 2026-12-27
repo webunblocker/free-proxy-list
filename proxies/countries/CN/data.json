@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "61.142.113.42",
+      "ip": "61.142.113.42",
+      "port": 6666,
+      "delay": 1452,
+      "country_code": "CN",
+      "country_name": "China",
+      "city": "Zhongshan",
+      "checks_up": 69,
+      "checks_down": 208,
+      "anon": 0,
+      "http": 0,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 1,
+      "protocols": [
+        "SOCKS5"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Transparent",
+      "uptime": 24,
+      "last_seen": "2026-12-27T17:34:29Z",
+      "last_checked": "2026-12-27T22:14:33Z",
+      "health_score": 21.173285198555956
+    }
+  ]
+}
