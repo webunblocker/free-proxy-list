@@ -1,2 +1,0 @@
-ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
-"61.142.113.42","6666","CN","China","SOCKS5","Unknown","false","Transparent","24","1452","2026-12-27T22:14:33Z","21.173285198555956"
