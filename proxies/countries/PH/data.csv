@@ -1,0 +1,2 @@
+ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
+"49.149.116.74","8082","PH","Philippines","HTTP","Unknown","false","Anonymous","92","2920","2026-12-30T23:31:10Z","78.56060606060606"

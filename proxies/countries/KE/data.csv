@@ -1,0 +1,2 @@
+ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
+"102.201.110.227","8080","KE","Kenya","HTTP","Unknown","false","Anonymous","61","1523","2026-12-30T23:30:30Z","52.30769230769231"

@@ -1,0 +1,2 @@
+ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
+"169.255.196.163","8080","ZA","South Africa","HTTP","Unknown","false","Anonymous","81","3994","2026-12-30T23:30:33Z","56.945337620578776"

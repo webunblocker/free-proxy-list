@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "host": "49.149.116.74",
+      "ip": "49.149.116.74",
+      "port": 8082,
+      "delay": 2920,
+      "country_code": "PH",
+      "country_name": "Philippines",
+      "city": "Malaybalay",
+      "checks_up": 244,
+      "checks_down": 20,
+      "anon": 3,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Anonymous",
+      "uptime": 92,
+      "last_seen": "2026-12-30T19:25:13Z",
+      "last_checked": "2026-12-30T23:31:10Z",
+      "health_score": 78.56060606060606
+    }
+  ]
+}

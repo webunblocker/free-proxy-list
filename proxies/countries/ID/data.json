@@ -1,0 +1,29 @@
+{
+  "data": [
+    {
+      "host": "157.10.237.68",
+      "ip": "157.10.237.68",
+      "port": 3128,
+      "delay": 977,
+      "country_code": "ID",
+      "country_name": "Indonesia",
+      "checks_up": 119,
+      "checks_down": 29,
+      "anon": 3,
+      "http": 1,
+      "ssl": 0,
+      "socks4": 0,
+      "socks5": 0,
+      "protocols": [
+        "HTTP"
+      ],
+      "anonymity_level": "Unknown",
+      "anonymity_tested": false,
+      "reported_anonymity_level": "Anonymous",
+      "uptime": 80,
+      "last_seen": "2026-12-30T19:59:14Z",
+      "last_checked": "2026-12-30T23:30:30Z",
+      "health_score": 80.4054054054054
+    }
+  ]
+}
