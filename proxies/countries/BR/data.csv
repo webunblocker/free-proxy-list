@@ -1,2 +1,0 @@
-ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
-"186.216.164.20","8080","BR","Brazil","HTTP","Unknown","false","Anonymous","72","3742","2026-12-30T23:30:37Z","51.02803738317756"

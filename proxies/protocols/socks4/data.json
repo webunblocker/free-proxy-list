@@ -4,11 +4,11 @@
       "host": "45.61.188.134",
       "ip": "45.61.188.134",
       "port": 44499,
-      "delay": 3252,
+      "delay": 552,
       "country_code": "ZZ",
       "country_name": "Unknown",
-      "checks_up": 36104,
-      "checks_down": 6390,
+      "checks_up": 36203,
+      "checks_down": 6417,
       "anon": 4,
       "http": 0,
       "ssl": 0,
@@ -22,9 +22,9 @@
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
       "uptime": 84,
-      "last_seen": "2026-12-30T23:29:18Z",
-      "last_checked": "2026-12-30T23:30:32Z",
-      "health_score": 59.473808067021224
+      "last_seen": "2026-12-31T06:19:18Z",
+      "last_checked": "2026-12-31T06:18:38Z",
+      "health_score": 84.94368840919756
     }
   ]
 }
