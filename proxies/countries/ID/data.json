@@ -1,14 +1,14 @@
 {
   "data": [
     {
-      "host": "157.10.237.68",
-      "ip": "157.10.237.68",
-      "port": 3128,
-      "delay": 3681,
+      "host": "163.61.83.75",
+      "ip": "163.61.83.75",
+      "port": 8080,
+      "delay": 1011,
       "country_code": "ID",
       "country_name": "Indonesia",
-      "checks_up": 257,
-      "checks_down": 67,
+      "checks_up": 157,
+      "checks_down": 4,
       "anon": 3,
       "http": 1,
       "ssl": 0,
@@ -20,10 +20,10 @@
       "anonymity_level": "Unknown",
       "anonymity_tested": false,
       "reported_anonymity_level": "Anonymous",
-      "uptime": 79,
-      "last_seen": "2026-12-31T01:37:13Z",
-      "last_checked": "2026-12-31T06:18:41Z",
-      "health_score": 55.52469135802469
+      "uptime": 97,
+      "last_seen": "2026-12-31T16:42:41Z",
+      "last_checked": "2026-12-31T19:47:58Z",
+      "health_score": 82.88819875776397
     }
   ]
 }
