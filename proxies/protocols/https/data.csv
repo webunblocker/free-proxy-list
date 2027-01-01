@@ -1,4 +1,6 @@
 ip,port,country_code,country_name,protocols,anonymity_level,anonymity_tested,reported_anonymity_level,uptime,delay,last_checked,health_score
-"64.188.1.169","8888","ZZ","Unknown","HTTP|HTTPS","Unknown","false","Transparent","63","95","2027-01-01T06:51:26Z","63.829787234042556"
-"103.165.41.114","3128","ZZ","Unknown","HTTPS","Unknown","false","Elite","73","1652","2027-01-01T06:51:27Z","62.86618444846293"
-"144.31.54.244","8082","ZZ","Unknown","HTTP|HTTPS","Unknown","false","Transparent","74","4170","2027-01-01T06:51:30Z","52.162887100707145"
+"103.68.111.190","8443","ZZ","Unknown","HTTP|HTTPS","Unknown","false","Transparent","91","669","2027-01-01T19:49:47Z","91.22807017543859"
+"43.216.197.62","55654","ZZ","Unknown","HTTP|HTTPS","Unknown","false","Transparent","21","5548","2027-01-01T19:50:13Z","14.736842105263156"
+"63.180.203.233","33254","ZZ","Unknown","HTTP|HTTPS","Unknown","false","Transparent","16","1241","2027-01-01T19:50:09Z","14.085714285714284"
+"43.216.197.62","8751","ZZ","Unknown","HTTP|HTTPS","Unknown","false","Transparent","14","6118","2027-01-01T19:50:11Z","10.225903614457831"
+"1.10.248.236","8080","ZZ","Unknown","HTTP|HTTPS","Unknown","false","Transparent","7","2644","2027-01-01T19:49:57Z","6.658607350096712"
