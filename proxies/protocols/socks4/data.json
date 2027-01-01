@@ -1,14 +1,14 @@
 {
   "data": [
     {
-      "host": "45.61.188.134",
-      "ip": "45.61.188.134",
-      "port": 44499,
-      "delay": 1957,
+      "host": "157.90.113.23",
+      "ip": "157.90.113.23",
+      "port": 9052,
+      "delay": 1698,
       "country_code": "ZZ",
       "country_name": "Unknown",
-      "checks_up": 36571,
-      "checks_down": 6465,
+      "checks_up": 10256,
+      "checks_down": 7503,
       "anon": 4,
       "http": 0,
       "ssl": 0,
@@ -21,64 +21,10 @@
       "anonymity_level": "Unknown",
       "anonymity_tested": false,
       "reported_anonymity_level": "Elite",
-      "uptime": 84,
-      "last_seen": "2026-12-31T19:49:18Z",
-      "last_checked": "2026-12-31T19:47:59Z",
-      "health_score": 72.23103913003067
-    },
-    {
-      "host": "176.9.107.170",
-      "ip": "176.9.107.170",
-      "port": 1081,
-      "delay": 1037,
-      "country_code": "ZZ",
-      "country_name": "Unknown",
-      "checks_up": 10615,
-      "checks_down": 6037,
-      "anon": 4,
-      "http": 0,
-      "ssl": 0,
-      "socks4": 1,
-      "socks5": 1,
-      "protocols": [
-        "SOCKS4",
-        "SOCKS5"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Elite",
-      "uptime": 63,
-      "last_seen": "2026-12-31T19:49:18Z",
-      "last_checked": "2026-12-31T19:47:58Z",
-      "health_score": 54.184182080230606
-    },
-    {
-      "host": "111.119.162.248",
-      "ip": "111.119.162.248",
-      "port": 10953,
-      "delay": 5816,
-      "country_code": "ZZ",
-      "country_name": "Unknown",
-      "checks_up": 162,
-      "checks_down": 123,
-      "anon": 4,
-      "http": 1,
-      "ssl": 1,
-      "socks4": 1,
-      "socks5": 1,
-      "protocols": [
-        "HTTP",
-        "HTTPS",
-        "SOCKS4",
-        "SOCKS5"
-      ],
-      "anonymity_level": "Unknown",
-      "anonymity_tested": false,
-      "reported_anonymity_level": "Elite",
-      "uptime": 56,
-      "last_seen": "2026-12-31T19:49:18Z",
-      "last_checked": "2026-12-31T19:48:03Z",
-      "health_score": 39.78947368421052
+      "uptime": 57,
+      "last_seen": "2027-01-01T06:49:18Z",
+      "last_checked": "2027-01-01T06:51:42Z",
+      "health_score": 49.0883495692325
     }
   ]
 }
